@@ -15,4 +15,4 @@ The aim of this project is to create a web application for management of music c
 * [ASP.NET MVC] (https://www.asp.net/mvc)
 * [Entity Framework] (https://www.asp.net/entity-framework)
 * [Twitter Bootstrap](https://v4-alpha.getbootstrap.com/) - css framework
-* [Resharper] (https://www.jetbrains.com/resharper/) - Visual Studio .NET tool
+* [Resharper] (https://www.jetbrains.com/resharper/) - Visual Studio .NET extension
