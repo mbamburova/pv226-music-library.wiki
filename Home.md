@@ -10,3 +10,8 @@ The aim of this project is to create a web application for management of music c
  User can also add or edit (e.g. add youTube link,...) reviews to albums and songs.
 * Administrator manages and confirms all changes in public database. The public database of songs is available via API (only for reading).
 * Application allows music streaming.  
+
+## Used technologies
+* [ASP.NET MVC] (https://www.asp.net/mvc)
+* [Entity Framework] (https://www.asp.net/entity-framework)
+* [Twitter Bootstrap](https://v4-alpha.getbootstrap.com/) - css framework
