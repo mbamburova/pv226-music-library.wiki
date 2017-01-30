@@ -13,7 +13,7 @@ The aim of this project is to create a web application for management of music c
 
 ## Important 
 ### Startup 
-Before starting the application make sure you have used command "update-database" in Tools > NuGet Package Manager > Package Manager Console with default project DAL to initialized the database.
+Before starting the application make sure you have used command **"update-database"** in **Tools > NuGet Package Manager > Package Manager Console** with default project DAL to initialized the database.
 
 ## Used technologies
 * [ASP.NET MVC] (https://www.asp.net/mvc)
