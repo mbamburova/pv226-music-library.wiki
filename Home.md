@@ -1,7 +1,7 @@
 # Welcome to the Music Library wiki!
 
 ## Team member:
-* [Silvia Borzová] (https://github.com/sborzova) (433320)
+* [Silvia Borzová] (https://github.com/sborzova)
 
 ## Official assignment
 The aim of this project is to create a web application for management of music collection. 
