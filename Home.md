@@ -11,6 +11,10 @@ The aim of this project is to create a web application for management of music c
 * Administrator manages and confirms all changes in public database. The public database of songs is available via API (only for reading).
 * Application allows music streaming.  
 
+## Important 
+### Startup 
+Before starting the application make sure you have used command "update-database" in Tools > NuGet Package Manager > Package Manager Console with default project DAL to initialized the database.
+
 ## Used technologies
 * [ASP.NET MVC] (https://www.asp.net/mvc)
 * [Entity Framework] (https://www.asp.net/entity-framework)
