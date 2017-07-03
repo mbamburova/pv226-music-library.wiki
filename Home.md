@@ -1,7 +1,7 @@
 # Welcome to the Music Library wiki!
 
 ## Team member:
-* [Silvia Borzová] (https://github.com/sborzova)
+* [Silvia Borzová](https://github.com/sborzova)
 
 ## Official assignment
 The aim of this project is to create a web application for management of music collection. 
@@ -16,7 +16,7 @@ The aim of this project is to create a web application for management of music c
 Before starting the application make sure you have used command **"update-database"** in **Tools > NuGet Package Manager > Package Manager Console** with default project DAL to initialized the database.
 
 ## Used technologies
-* [ASP.NET MVC] (https://www.asp.net/mvc)
-* [Entity Framework] (https://www.asp.net/entity-framework)
+* [ASP.NET MVC](https://www.asp.net/mvc)
+* [Entity Framework](https://www.asp.net/entity-framework)
 * [Twitter Bootstrap](https://v4-alpha.getbootstrap.com/) - css framework
-* [Resharper] (https://www.jetbrains.com/resharper/) - Visual Studio .NET extension
+* [Resharper](https://www.jetbrains.com/resharper/) - Visual Studio .NET extension
