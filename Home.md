@@ -1,6 +1,7 @@
 # Welcome to the Music Library wiki!
 
-## Team member:
+## Team members:
+* [Michaela Bamburová](https://github.com/mbamburova)
 * [Silvia Borzová](https://github.com/sborzova)
 
 ## Official assignment
